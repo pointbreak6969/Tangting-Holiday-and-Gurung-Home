@@ -1,46 +1,47 @@
-const menuButton = document.querySelector('.parent button');
-const menuIcon = menuButton.querySelector('i');
-const dropdownMenu = document.getElementById("right");
+(function () {
+  const toggleBtn = document.querySelector("[data-menu-toggle]");
+  const drawer = document.querySelector("[data-mobile-drawer]");
 
-function toggle() {
-    const isOpen = dropdownMenu.classList.contains("show");
-    
-    if (isOpen) {
-        closeMenu();
-    } else {
-        openMenu();
-    }
-}
+  if (toggleBtn && drawer) {
+    const openIcon = toggleBtn.querySelector("[data-icon-open]");
+    const closeIcon = toggleBtn.querySelector("[data-icon-close]");
 
-function openMenu() {
-    dropdownMenu.classList.add("show");
-    menuIcon.classList.remove("fa-bars");
-    menuIcon.classList.add("fa-xmark");
-    menuButton.classList.add("active");
-}
+    const setMenuState = (isOpen) => {
+      drawer.classList.toggle("is-open", isOpen);
+      toggleBtn.setAttribute("aria-expanded", String(isOpen));
+      if (openIcon && closeIcon) {
+        openIcon.hidden = isOpen;
+        closeIcon.hidden = !isOpen;
+      }
+    };
 
-function closeMenu() {
-    dropdownMenu.classList.remove("show");
-    menuIcon.classList.remove("fa-xmark");
-    menuIcon.classList.add("fa-bars");
-    menuButton.classList.remove("active");
-}
-
-document.addEventListener('click', (event) => {
-    const isMenuClick = menuButton.contains(event.target);
-    const isDropdownClick = dropdownMenu.contains(event.target);
-    
-    if (!isMenuClick && !isDropdownClick && dropdownMenu.classList.contains("show")) {
-        closeMenu();
-    }
-});
-
-dropdownMenu.addEventListener('click', (event) => {
-    event.stopPropagation();
-});
-document.querySelectorAll(".call").forEach(button => {
-    button.addEventListener("click", function() {
-        const phoneNumber = "+9779856028827";
-        window.open(`tel:${phoneNumber}`);
+    toggleBtn.addEventListener("click", (event) => {
+      event.stopPropagation();
+      const currentlyOpen = drawer.classList.contains("is-open");
+      setMenuState(!currentlyOpen);
     });
-});
+
+    document.addEventListener("click", (event) => {
+      if (
+        drawer.classList.contains("is-open") &&
+        !drawer.contains(event.target) &&
+        !toggleBtn.contains(event.target)
+      ) {
+        setMenuState(false);
+      }
+    });
+
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && drawer.classList.contains("is-open")) {
+        setMenuState(false);
+        toggleBtn.focus();
+      }
+    });
+  }
+
+  document.querySelectorAll(".call").forEach((button) => {
+    button.addEventListener("click", () => {
+      window.location.href = "tel:+9779856028827";
+    });
+  });
+})();

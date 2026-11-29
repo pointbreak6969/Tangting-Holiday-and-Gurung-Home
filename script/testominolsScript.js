@@ -1,57 +1,82 @@
-const testimonials = [
+(function () {
+  const featuredNotes = [
     {
+      author: "Sarah and Michael",
+      origin: "Australia",
       content:
-        "The rooms exceeded our expectations! The staff was incredibly helpful and the amenities were top-notch. We'll definitely be returning for our next vacation.",
-      author: "Sarah Johnson",
-      role: "Business Traveler",
+        "Waking up to the sunrise views across the mountain ridges was unforgettable. The traditional Nepali meals prepared by the family were authentic and generous, and we felt genuinely welcomed throughout our stay.",
     },
     {
+      author: "Lisa",
+      origin: "Netherlands",
       content:
-        "Perfect location, immaculate rooms, and outstanding service. The attention to detail really made our stay special.",
-      author: "Michael Chen",
-      role: "Family Vacation",
+        "The traditional stone architecture blends naturally into the hillside. Watching sunrise over the Annapurna range while drinking locally grown tea is a memory I will keep for a long time.",
     },
     {
+      author: "Thomas",
+      origin: "Switzerland",
       content:
-        "A wonderful experience from check-in to check-out. The room was comfortable and the staff went above and beyond.",
-      author: "Emma Martinez",
-      role: "Weekend Getaway",
+        "A calm balance of day hikes and rest. The village trails challenged us just enough, and the quiet evenings by the fire with homemade snacks made Tangting feel like a second home.",
     },
     {
+      author: "David",
+      origin: "Canada",
       content:
-        "Exceptional value for money. The amenities and service quality far exceeded what we expected at this price point.",
-      author: "James Wilson",
-      role: "Leisure Stay",
+        "As a solo traveler, I valued the warmth and ease at the homestay. Early morning tea overlooking the valley followed by a hearty breakfast started every day well.",
     },
   ];
 
-  let currentTestimonialIndex = 0;
-  const testimonialContent = document.getElementById("testimonialContent");
+  const stage = document.getElementById("testimonialContent");
+  const counter = document.getElementById("testimonialCounter");
+  const prevBtn = document.getElementById("testimonialPrev");
+  const nextBtn = document.getElementById("testimonialNext");
 
-  function updateTestimonial() {
-    const testimonial = testimonials[currentTestimonialIndex];
+  if (!stage) return;
 
-    testimonialContent.style.opacity = "0";
+  let index = 0;
 
-    setTimeout(() => {
-      testimonialContent.innerHTML = `
-          <blockquote class="text-xl italic text-gray-700 mb-4">"${testimonial.content}"</blockquote>
-          <div class="flex items-center">
-            <div class="ml-4">
-              <p class="font-semibold text-gray-800">${testimonial.author}</p>
-              <p class="text-gray-600">${testimonial.role}</p>
-            </div>
-          </div>
-        `;
-      testimonialContent.style.opacity = "1";
-    }, 500);
-
-    currentTestimonialIndex =
-      (currentTestimonialIndex + 1) % testimonials.length;
+  function formatIndex(n) {
+    return String(n + 1).padStart(2, "0");
   }
 
-  // Initial load
-  updateTestimonial();
+  function renderNote(nextIndex, animate) {
+    index = (nextIndex + featuredNotes.length) % featuredNotes.length;
+    const note = featuredNotes[index];
 
-  // Auto-rotate testimonials every 5 seconds
-  setInterval(updateTestimonial, 5000);
+    const applyContent = () => {
+      stage.innerHTML = `
+        <blockquote class="quote-text">${note.content}</blockquote>
+        <div class="quote-meta">
+          <div>
+            <p class="review-author">${note.author}</p>
+            <p class="caption">${note.origin}</p>
+          </div>
+          <span class="mono" style="color: var(--ink-muted)">5.0 / 5.0</span>
+        </div>
+      `;
+      if (counter) {
+        counter.textContent = `${formatIndex(index)} / ${String(
+          featuredNotes.length
+        ).padStart(2, "0")}`;
+      }
+      stage.style.opacity = "1";
+    };
+
+    if (!animate) {
+      applyContent();
+      return;
+    }
+
+    stage.style.opacity = "0";
+    window.setTimeout(applyContent, 160);
+  }
+
+  if (prevBtn) {
+    prevBtn.addEventListener("click", () => renderNote(index - 1, true));
+  }
+  if (nextBtn) {
+    nextBtn.addEventListener("click", () => renderNote(index + 1, true));
+  }
+
+  renderNote(0, false);
+})();

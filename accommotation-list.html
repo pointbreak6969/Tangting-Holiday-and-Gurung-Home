@@ -3,489 +3,439 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Accommodation-Tanting Holiday and Gurung Home</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script
-      src="https://kit.fontawesome.com/3365f0433b.js"
-      crossorigin="anonymous"
-    ></script>
-    <link rel="icon" type="image/x-icon" href="./assets/images/favicon.png">
+    <title>Accommodation — Tangting Holiday and Gurung Home</title>
+    <meta
+      name="description"
+      content="Explore stone-house rooms, family basic rooms, twin rooms, and sheltered tent stays at Tangting Holiday and Gurung Home."
+    />
+    <link rel="icon" type="image/png" href="./assets/images/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="./style/style.css" />
-    <style>
-      .room-card {
-          position: relative;
-          overflow: hidden;
-          transition: transform 0.3s ease;
-      }
-      .room-card:hover {
-          transform: scale(1.05);
-          z-index: 10;
-          box-shadow: 0 10px 15px rgba(0,0,0,0.1);
-      }
-  </style>
   </head>
   <body>
-    <header>
-      <div class="bg-slate-400 text-white">
-        <div class="container mx-auto">
-          <div
-            class="flex flex-col sm:flex-row justify-between items-center py-3 px-4 space-y-4 sm:space-y-0"
-          >
-            <div class="w-full sm:w-auto">
-              <ul
-                class="flex flex-wrap justify-center sm:justify-start items-center gap-4 text-sm text-white"
-              >
-                <li>
-                  <a href="#" class="hover:text-gray-800">Terms & Conditions</a>
-                </li>
-                <li><a href="#" class="hover:text-gray-800">FAQS</a></li>
-                <li>
-                  <a href="#" class="hover:text-gray-800">Informations</a>
-                </li>
-                <li>
-                  <a
-                    href="https://maps.app.goo.gl/FwYaszjDjk2MNGN49"
-                    class="hover:text-gray-800"
-                    >Sitemap</a
-                  >
-                </li>
-              </ul>
-            </div>
-            <div class="flex items-center gap-4 text-xl">
-              <i class="fa-brands fa-google"></i>
-              <i class="fa-brands fa-facebook"></i>
-              <i class="fa-brands fa-square-x-twitter"></i>
-            </div>
-          </div>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="./index.html" class="brand">
+          <img
+            src="./assets/images/favicon.png"
+            alt="Tangting Holiday and Gurung Home emblem"
+            class="brand-mark"
+            width="36"
+            height="36"
+          />
+          <span class="brand-name">Tangting Holiday</span>
+        </a>
+
+        <nav aria-label="Primary">
+          <ul class="nav-links">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li>
+              <a href="./accommotation-list.html" aria-current="page">Accommodation</a>
+            </li>
+            <li><a href="./gallery.html">Gallery</a></li>
+            <li><a href="./testimonials.html">Testimonials</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <a href="tel:+9779856028827" class="header-phone">+977 985-6028827</a>
+          <a href="./contact.html" class="btn btn-primary btn-sm">Book a stay</a>
         </div>
-      </div>
 
-      <div class="row2">
-        <div class="w-full bg-white shadow-sm">
-          <div class="container mx-auto">
-            <div
-              class="flex flex-col md:flex-row items-center justify-between py-4 px-4 space-y-2 md:space-y-0"
-            >
-              <div class="flex items-center space-x-2">
-                <i class="fa-solid fa-envelope text-gray-600"></i>
-                <a
-                  herf="mailto: tamuprakash499@gmail.com"
-                  class="text-gray-600 hover:text-gray-800 text-sm"
-                  >tamuprakash499@gmail.com</a
-                >
-              </div>
-
-              <div class="flex items-center space-x-2">
-                <i class="fa-solid fa-phone text-gray-600"></i>
-                <a href="tel:+977 9856028827" class="text-gray-600 text-sm">
-                  +977 985-6028827
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-        <!-- End Upper Header -->
-      </div>
-      <!-- End Row2 -->
-
-      <!-- Navigation -->
-      <nav id="nav">
-        <ul
-          id="navlist"
-          class="sf-menu bg-[#31CEC3] p-4 hidden clearfix md:flex items-center justify-center gap-5 text-xl text-white font-serif"
+        <button
+          type="button"
+          class="menu-toggle"
+          data-menu-toggle
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          aria-label="Toggle navigation menu"
         >
-          <li><a href="../index.html">Home</a></li>
-          <li><a href="./about.html">About Us</a></li>
-          <li class="current">
-            <a href="./accommotation-list.html">Accommodation</a>
-          </li>
-          <li><a href="./gallery.html">Gallery</a></li>
-          <li><a href="./testimonials.html">Testimonials</a></li>
-
-          <li><a href="./contact.html">Contact Us</a></li>
-        </ul>
-        <div class="md:hidden parent">
-          <div
-            class="flex items-center justify-end text-2xl font-bold bg-[#31CEC3] p-4"
+          <svg data-icon-open class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+          <svg
+            data-icon-close
+            class="icon"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+            hidden
           >
-            <button onclick="toggle()"><i class="fa-solid fa-bars"></i></button>
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <div id="mobile-nav" class="mobile-drawer" data-mobile-drawer>
+      <ul class="mobile-nav-list">
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./about.html">About</a></li>
+        <li>
+          <a href="./accommotation-list.html" aria-current="page">Accommodation</a>
+        </li>
+        <li><a href="./gallery.html">Gallery</a></li>
+        <li><a href="./testimonials.html">Testimonials</a></li>
+        <li><a href="./contact.html">Contact</a></li>
+      </ul>
+      <div class="mobile-drawer-footer">
+        <a href="tel:+9779856028827" class="header-phone">+977 985-6028827</a>
+        <a href="./contact.html" class="btn btn-primary">Book a stay</a>
+      </div>
+    </div>
+
+    <main>
+      <section class="page-header">
+        <div class="container">
+          <div class="page-header-inner reveal">
+            <p class="place-signature">Accommodation · 4 stay options</p>
+            <h1 class="page-title">Rooms and tent stays</h1>
+            <p class="subhead">
+              Clean mountain rooms inside the Gurung house and sheltered tent beds on the terraced grounds, booked directly with our family
+            </p>
           </div>
-          <div id="right" class="child">
-            <ul>
-              <li><a href="./index.html">Home</a></li>
-              <li class="responsive-current">
-                <a href="./accommotation-list.html">Accommodation</a>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="stay-list">
+            <!-- Stay 01 -->
+            <article class="card stay-row">
+              <div class="stay-media">
+                <img
+                  src="./assets/images/room11.jpg"
+                  alt="Elegant Room with twin wooden beds, patterned curtains, and attached bath"
+                  width="1600"
+                  height="1200"
+                />
+              </div>
+              <div class="stay-content">
+                <div style="display: flex; flex-direction: column; gap: 8px">
+                  <span class="mono" style="color: var(--ink-muted)">01 · Private bath</span>
+                  <h2 class="section-title">Elegant Room</h2>
+                </div>
+                <p class="body-text">
+                  Our most private room for two guests, with an attached bathroom, wide mountain window, and quiet wooden beds.
+                </p>
+                <ul class="amenity-list">
+                  <li>
+                    <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                      <polyline points="20 6 9 17 4 12" />
+                    </svg>
+                    <span>Attached toilet and bathroom</span>
+                  </li>
+                  <li>
+                    <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                      <polyline points="20 6 9 17 4 12" />
+                    </svg>
+                    <span>High-speed internet</span>
+                  </li>
+                  <li>
+                    <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                      <polyline points="20 6 9 17 4 12" />
+                    </svg>
+                    <span>Panoramic mountain window</span>
+                  </li>
+                </ul>
+                <div style="padding-top: 8px">
+                  <button type="button" class="btn btn-primary call">
+                    Call to book
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Stay 02 -->
+            <article class="card stay-row stay-row--reverse">
+              <div class="stay-media">
+                <img
+                  src="./assets/images/room5.jpg"
+                  alt="Family Basic Room with double beds, pitched ceiling, and wooden window"
+                  width="1600"
+                  height="1200"
+                  loading="lazy"
+                />
+              </div>
+              <div class="stay-content">
+                <div style="display: flex; flex-direction: column; gap: 8px">
+                  <span class="mono" style="color: var(--ink-muted)">02 · Family stay</span>
+                  <h2 class="section-title">Family Basic Room</h2>
+                </div>
+                <p class="body-text">
+                  A clean, welcoming room arranged for families or small groups traveling together, with warm blankets and timber shutters overlooking the village.
+                </p>
+                <ul class="amenity-list">
+                  <li>
+                    <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                      <polyline points="20 6 9 17 4 12" />
+                    </svg>
+                    <span>High-speed internet</span>
+                  </li>
+                  <li>
+                    <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                      <polyline points="20 6 9 17 4 12" />
+                    </svg>
+                    <span>Comfortable family beds</span>
+                  </li>
+                  <li>
+                    <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                      <polyline points="20 6 9 17 4 12" />
+                    </svg>
+                    <span>Village and hillside view</span>
+                  </li>
+                  <li>
+                    <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                      <polyline points="20 6 9 17 4 12" />
+                    </svg>
+                    <span>Wardrobe available</span>
+                  </li>
+                </ul>
+                <div style="padding-top: 8px">
+                  <button type="button" class="btn btn-primary call">
+                    Call to book
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Stay 03 -->
+            <article class="card stay-row">
+              <div class="stay-media">
+                <img
+                  src="./assets/images/room3.jpg"
+                  alt="Twin Basic Room with two tidy wooden beds and fresh linens"
+                  width="1600"
+                  height="1200"
+                  loading="lazy"
+                />
+              </div>
+              <div class="stay-content">
+                <div style="display: flex; flex-direction: column; gap: 8px">
+                  <span class="mono" style="color: var(--ink-muted)">03 · Twin beds</span>
+                  <h2 class="section-title">Twin Basic Room</h2>
+                </div>
+                <p class="body-text">
+                  Simple, bright twin-bed accommodation suited to trekkers and friends looking for a tidy room and quiet sleep.
+                </p>
+                <ul class="amenity-list">
+                  <li>
+                    <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                      <polyline points="20 6 9 17 4 12" />
+                    </svg>
+                    <span>Two separate beds</span>
+                  </li>
+                  <li>
+                    <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                      <polyline points="20 6 9 17 4 12" />
+                    </svg>
+                    <span>Soft pillows and warm quilts</span>
+                  </li>
+                  <li>
+                    <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                      <polyline points="20 6 9 17 4 12" />
+                    </svg>
+                    <span>Clean and tidy upkeep</span>
+                  </li>
+                </ul>
+                <div style="padding-top: 8px">
+                  <button type="button" class="btn btn-primary call">
+                    Call to book
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Stay 04 -->
+            <article class="card stay-row stay-row--reverse">
+              <div class="stay-media">
+                <div class="stay-media-pair">
+                  <img
+                    src="./assets/images/tent-room.jpg"
+                    alt="Warm tent room interior with insulated sleeping bags"
+                    width="1600"
+                    height="1200"
+                    loading="lazy"
+                  />
+                  <img
+                    src="./assets/images/room17.jpg"
+                    alt="Woven bamboo loft sleeping area with group beds"
+                    width="1200"
+                    height="1600"
+                    loading="lazy"
+                  />
+                </div>
+              </div>
+              <div class="stay-content">
+                <div style="display: flex; flex-direction: column; gap: 8px">
+                  <span class="mono" style="color: var(--ink-muted)">04 · Outdoor &amp; group stay</span>
+                  <h2 class="section-title">Tent Room and Bamboo Loft</h2>
+                </div>
+                <p class="body-text">
+                  Stay close to the open mountain air in our sheltered tent beds or woven bamboo loft, ideal for trekking groups and nature lovers.
+                </p>
+                <ul class="amenity-list">
+                  <li>
+                    <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                      <polyline points="20 6 9 17 4 12" />
+                    </svg>
+                    <span>Sheltered tent camping experience</span>
+                  </li>
+                  <li>
+                    <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                      <polyline points="20 6 9 17 4 12" />
+                    </svg>
+                    <span>High-speed WiFi</span>
+                  </li>
+                  <li>
+                    <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                      <polyline points="20 6 9 17 4 12" />
+                    </svg>
+                    <span>Group bedding available</span>
+                  </li>
+                </ul>
+                <div style="padding-top: 8px">
+                  <button type="button" class="btn btn-primary call">
+                    Call to book
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="card booking-band">
+            <div style="display: flex; flex-direction: column; gap: 8px">
+              <h2 class="card-title" style="font-size: 20px">
+                Check availability and seasonal rates
+              </h2>
+              <p class="body-text">
+                Call our family directly to reserve rooms, meals, or group tent stays in Tangting
+              </p>
+            </div>
+            <div style="display: flex; flex-wrap: wrap; gap: 12px">
+              <a href="tel:+9779856028827" class="btn btn-primary">
+                Call +977 985-6028827
+              </a>
+              <a
+                href="./assets/pdfs/Terms%20and%20Conditions.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary"
+              >
+                Terms (PDF)
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-main">
+          <div class="footer-brand">
+            <p class="footer-brand-title">Tangting Holiday and Gurung Home</p>
+            <p class="mono" style="color: var(--ink-on-dark-muted)">
+              28.33° N, 84.11° E · Madi-02, Tangting, Kaski
+            </p>
+            <ul class="footer-list" style="margin-top: 4px">
+              <li>
+                <a
+                  href="https://maps.app.goo.gl/FwYaszjDjk2MNGN49"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="footer-contact-row"
+                >
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                  <span>Madi Rural Municipality Ward No. 2, Tangting, Kaski, Nepal</span>
+                </a>
               </li>
+              <li>
+                <a href="tel:+9779856028827" class="footer-contact-row tabular">
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                    />
+                  </svg>
+                  <span>+977 985-6028827</span>
+                </a>
+              </li>
+              <li>
+                <a href="mailto:tamuprakash499@gmail.com" class="footer-contact-row">
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="2" y="4" width="20" height="16" rx="2" />
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                  </svg>
+                  <span>tamuprakash499@gmail.com</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h2 class="footer-heading">Explore</h2>
+            <ul class="footer-list">
+              <li><a href="./index.html">Home</a></li>
+              <li><a href="./about.html">About us</a></li>
+              <li><a href="./accommotation-list.html">Accommodation</a></li>
               <li><a href="./gallery.html">Gallery</a></li>
               <li><a href="./testimonials.html">Testimonials</a></li>
-
-              <li><a href="./contact.html">Contact Us</a></li>
+              <li><a href="./contact.html">Contact</a></li>
             </ul>
           </div>
-        </div>
-      </nav>
-      <!-- Navigation -->
-    </header>
-    <main>
-      <div class="max-w-6xl p-6 mx-auto bg-slate-100">
-        <!-- Room 1 (Left) -->
-        <div class="flex flex-col md:flex-row py-8 border-b border-slate-200">
-          <div class="md:w-1/2 pr-8">
-            <img
-              loading="lazy"
-              src="./assets/images/room11.jpg"
-              alt="Luxurious Room"
-              class="w-full h-full object-cover room-card"
-            />
-          </div>
-          <div class="md:w-1/2 p-8 pt-4">
-            <h2 class="text-2xl font-bold mb-4">Elegent Room</h2>
-            <p class="text-gray-600 mb-6">
-              Experience unmatched comfort and elegance in our Elegent Room,
-              featuring premium amenities.
-            </p>
-            <ul class="space-y-3 mb-6">
-              <li class="flex items-center">
-                <svg
-                  class="w-5 h-5 mr-3 text-teal-500"
-                  fill="currentColor"
-                  viewBox="0 0 20 20"
-                >
-                  <path
-                    d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
-                  />
-                </svg>
-               Attached Toilet and Bathroom
-              </li>
-              <li class="flex items-center">
-                <svg
-                  class="w-5 h-5 mr-3 text-teal-500"
-                  fill="currentColor"
-                  viewBox="0 0 20 20"
-                >
-                  <path
-                    d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
-                  />
-                </svg>
-                High Speed Internet
-              </li>
-              <li class="flex items-center">
-                <svg
-                  class="w-5 h-5 mr-3 text-teal-500"
-                  fill="currentColor"
-                  viewBox="0 0 20 20"
-                >
-                  <path
-                    d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
-                  />
-                </svg>
-                Panoramic Window
-              </li>
-            </ul>
-            <button
-              class="bg-teal-400 call text-white px-6 py-3 rounded-lg hover:bg-teal-500 transition-colors"
-            >
-              Book Now!
-            </button>
-          </div>
-        </div>
 
-        <!-- Room 2 (Right) -->
-        <div
-          class="flex flex-col md:flex-row-reverse py-8 border-b border-slate-200"
-        >
-          <div class="md:w-1/2 pl-8">
-            <img
-              loading="lazy"
-              src="./assets/images/room5.jpg"
-              alt="Executive Suite"
-              class="w-full h-full object-cover room-card"
-            />
-          </div>
-          <div class="md:w-1/2 p-8 pt-4">
-            <h2 class="text-2xl font-bold mb-4">Basic Room</h2>
-            <p class="text-gray-600 mb-6">
-              A comfortable and clean room confortable for family.
-            </p>
-            <ul class="space-y-3 mb-6">
-              <li class="flex items-center">
-                <svg
-                  class="w-5 h-5 mr-3 text-teal-500"
-                  fill="currentColor"
-                  viewBox="0 0 20 20"
-                >
-                  <path
-                    d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
-                  />
-                </svg>
-                High Speed Internet
-              </li>
-              <li class="flex items-center">
-                <svg
-                  class="w-5 h-5 mr-3 text-teal-500"
-                  fill="currentColor"
-                  viewBox="0 0 20 20"
-                >
-                  <path
-                    d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
-                  />
-                </svg>
-                Comfortable Beds
-              </li>
-              <li class="flex items-center">
-                <svg
-                  class="w-5 h-5 mr-3 text-teal-500"
-                  fill="currentColor"
-                  viewBox="0 0 20 20"
-                >
-                  <path
-                    d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
-                  />
-                </svg>
-                City View
-              </li>
-            </ul>
-            <button
-              class="bg-teal-400 call text-white px-6 py-3 rounded-lg hover:bg-teal-500 transition-colors"
-            >
-              Wardrobe Available
-            </button>
-          </div>
-        </div>
-
-        <!-- Room 3 (Left) -->
-        <div class="flex flex-col md:flex-row py-8 border-b border-slate-200">
-          <div class="md:w-1/2 pr-8">
-            <img
-              loading="lazy"
-              src="./assets/images/room3.jpg"
-              alt="Deluxe Suite"
-              class="w-full h-full object-cover room-card"
-            />
-          </div>
-          <div class="md:w-1/2 p-8 pt-4">
-            <h2 class="text-2xl font-bold mb-4">Basic </h2>
-            <p class="text-gray-600 mb-6">
-              Discover the perfect balance of style and comfort in our Basic 
-              Room.
-            </p>
-            <ul class="space-y-3 mb-6">
-              <li class="flex items-center">
-                <svg
-                  class="w-5 h-5 mr-3 text-teal-500"
-                  fill="currentColor"
-                  viewBox="0 0 20 20"
-                >
-                  <path
-                    d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
-                  />
-                </svg>
-               Two Small Beds
-              </li>
-              <li class="flex items-center">
-                <svg
-                  class="w-5 h-5 mr-3 text-teal-500"
-                  fill="currentColor"
-                  viewBox="0 0 20 20"
-                >
-                  <path
-                    d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
-                  />
-                </svg>
-                Soft Pillows
-              </li>
-              <li class="flex items-center">
-                <svg
-                  class="w-5 h-5 mr-3 text-teal-500"
-                  fill="currentColor"
-                  viewBox="0 0 20 20"
-                >
-                  <path
-                    d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
-                  />
-                </svg>
-                Clean And Tidy
-              </li>
-            </ul>
-            <button
-              class="bg-teal-400 call text-white px-6 py-3 rounded-lg hover:bg-teal-500 transition-colors"
-            >
-              Book Now!
-            </button>
-          </div>
-        </div>
-
-        <!-- Room 4 (Right) -->
-        <div class="flex flex-col md:flex-row-reverse py-8">
-          <div class="md:w-1/2 pl-8">
-            <img
-              loading="lazy"
-              src="./assets/images/room17.jpg"
-              alt="Premium Room"
-              class="w-full h-[450px] object-cover"
-            />
-          </div>
-          <div class="md:w-1/2 p-8 pt-4">
-            <h2 class="text-2xl font-bold mb-4">Tent Room</h2>
-            <p class="text-gray-600 mb-6">
-              Experience the great outdoors in our Tent Room, featuring a
-              comfortable bed.
-            </p>
-            <ul class="space-y-3 mb-6">
-              <li class="flex items-center">
-                <svg
-                  class="w-5 h-5 mr-3 text-teal-500"
-                  fill="currentColor"
-                  viewBox="0 0 20 20"
-                >
-                  <path
-                    d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
-                  />
-                </svg>
-               Enjoy The Experience Of Tent
-              </li>
-              <li class="flex items-center">
-                <svg
-                  class="w-5 h-5 mr-3 text-teal-500"
-                  fill="currentColor"
-                  viewBox="0 0 20 20"
-                >
-                  <path
-                    d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
-                  />
-                </svg>
-                High-Speed WiFi
-              </li>
-              <li class="flex items-center">
-                <svg
-                  class="w-5 h-5 mr-3 text-teal-500"
-                  fill="currentColor"
-                  viewBox="0 0 20 20"
-                >
-                  <path
-                    d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
-                  />
-                </svg>
-                Plenty of Beds 
-              </li>
-            </ul>
-            <button
-              class="bg-teal-400 call text-white px-6 py-3 rounded-lg hover:bg-teal-500 transition-colors"
-            >
-              Book Now!
-            </button>
-          </div>
-        </div>
-      </div>
-    </main>
-    <footer class="bg-gray-900 text-gray-300">
-      <div class="container mx-auto px-4 py-8">
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-          <!-- Contact Information -->
-          <div class="space-y-4">
-            <h3 class="text-xl font-semibold text-white mb-4">
-              Luxury Hotel & Spa
-            </h3>
-            <div class="space-y-2">
-              <p class="flex items-start">
-                <svg
-                  class="w-5 h-5 mt-1 mr-2"
-                  fill="none"
-                  stroke="currentColor"
-                  viewBox="0 0 24 24"
-                >
-                  <path
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    stroke-width="2"
-                    d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"
-                  />
-                  <path
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    stroke-width="2"
-                    d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"
-                  />
-                </svg>
-                <span>123 Luxury Avenue<br />Beverly Hills, CA 90210</span>
-              </p>
-              <p class="flex items-center">
-                <svg
-                  class="w-5 h-5 mr-2"
-                  fill="none"
-                  stroke="currentColor"
-                  viewBox="0 0 24 24"
-                >
-                  <path
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    stroke-width="2"
-                    d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"
-                  />
-                </svg>
-                <span>+1 (555) 123-4567</span>
-              </p>
-              <p class="flex items-center">
-                <svg
-                  class="w-5 h-5 mr-2"
-                  fill="none"
-                  stroke="currentColor"
-                  viewBox="0 0 24 24"
-                >
-                  <path
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    stroke-width="2"
-                    d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
-                  />
-                </svg>
-                <span>info@luxuryhotel.com</span>
-              </p>
-            </div>
-          </div>
-
-          <!-- Quick Links -->
           <div>
-            <h4 class="text-white text-lg font-semibold mb-4">Quick Links</h4>
-            <ul class="grid grid-cols-2 gap-2">
+            <h2 class="footer-heading">Guest information</h2>
+            <ul class="footer-list">
               <li>
                 <a
-                  href="#"
-                  class="hover:text-white transition-colors duration-300"
-                  >About Us</a
+                  href="./assets/pdfs/Terms%20and%20Conditions.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
                 >
+                  Terms and conditions (PDF)
+                </a>
               </li>
               <li>
                 <a
-                  href="#"
-                  class="hover:text-white transition-colors duration-300"
-                  >Our Rooms</a
+                  href="https://maps.app.goo.gl/FwYaszjDjk2MNGN49"
+                  target="_blank"
+                  rel="noopener noreferrer"
                 >
+                  Location on Google Maps
+                </a>
               </li>
               <li>
-                <a
-                  href="#"
-                  class="hover:text-white transition-colors duration-300"
-                  >Services</a
-                >
-              </li>
-              <li>
-                <a
-                  href="#"
-                  class="hover:text-white transition-colors duration-300"
-                  >Contact</a
-                >
+                <a href="tel:+9779846040974" class="tabular">
+                  Alternate line: +977 984-6040974
+                </a>
               </li>
             </ul>
+            <p class="caption" style="color: var(--ink-on-dark-muted); margin-top: 20px">
+              Call directly for current room and meal rates
+            </p>
           </div>
         </div>
 
-        <!-- Copyright -->
-        <div class="border-t border-gray-800 mt-8 pt-6 text-sm text-center">
-          <p>&copy; 2025 Luxury Hotel & Spa. All rights reserved.</p>
+        <div class="footer-bottom">
+          <p>&copy; 2026 Tangting Holiday and Gurung Home</p>
+          <p>Madi Rural Municipality, Tangting, Kaski-02</p>
         </div>
       </div>
     </footer>
+
     <script src="./script/responsive.js"></script>
   </body>
 </html>

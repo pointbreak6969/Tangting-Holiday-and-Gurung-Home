@@ -1,457 +1,519 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Gallery- Tangting Holiday and Gurung Home</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script
-      src="https://kit.fontawesome.com/3365f0433b.js"
-      crossorigin="anonymous"
-    ></script>
-    <link rel="icon" type="image/x-icon" href="./assets/images/favicon.png" />
+    <title>Gallery — Tangting Holiday and Gurung Home</title>
+    <meta
+      name="description"
+      content="Photographs and short videos of Tangting village, mountain views, guest gatherings, and life at Tangting Holiday and Gurung Home."
+    />
+    <link rel="icon" type="image/png" href="./assets/images/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="./style/style.css" />
   </head>
   <body>
-    <header>
-      <div class="bg-slate-400 text-white">
-        <div class="container mx-auto">
-          <div
-            class="flex flex-col sm:flex-row justify-between items-center py-3 px-4 space-y-4 sm:space-y-0"
-          >
-            <div class="w-full sm:w-auto">
-              <ul
-                class="flex flex-wrap justify-center sm:justify-start items-center gap-4 text-sm text-white"
-              >
-                <li>
-                  <a href="#" class="hover:text-gray-800">Terms & Conditions</a>
-                </li>
-                <li><a href="#" class="hover:text-gray-800">FAQS</a></li>
-                <li>
-                  <a href="#" class="hover:text-gray-800">Informations</a>
-                </li>
-                <li>
-                  <a
-                    href="https://maps.app.goo.gl/FwYaszjDjk2MNGN49"
-                    class="hover:text-gray-800"
-                    >Sitemap</a
-                  >
-                </li>
-              </ul>
-            </div>
-            <div class="flex items-center gap-4 text-xl">
-              <i class="fa-brands fa-google"></i>
-              <i class="fa-brands fa-facebook"></i>
-              <i class="fa-brands fa-square-x-twitter"></i>
-            </div>
-          </div>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="./index.html" class="brand">
+          <img
+            src="./assets/images/favicon.png"
+            alt="Tangting Holiday and Gurung Home emblem"
+            class="brand-mark"
+            width="36"
+            height="36"
+          />
+          <span class="brand-name">Tangting Holiday</span>
+        </a>
+
+        <nav aria-label="Primary">
+          <ul class="nav-links">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="./accommotation-list.html">Accommodation</a></li>
+            <li><a href="./gallery.html" aria-current="page">Gallery</a></li>
+            <li><a href="./testimonials.html">Testimonials</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <a href="tel:+9779856028827" class="header-phone">+977 985-6028827</a>
+          <a href="./contact.html" class="btn btn-primary btn-sm">Book a stay</a>
         </div>
-      </div>
 
-      <div class="row2">
-        <div class="w-full bg-white shadow-sm">
-          <div class="container mx-auto">
-            <div
-              class="flex flex-col md:flex-row items-center justify-between py-4 px-4 space-y-2 md:space-y-0"
-            >
-              <div class="flex items-center space-x-2">
-                <i class="fa-solid fa-envelope text-gray-600"></i>
-                <a
-                  herf="mailto: tamuprakash499@gmail.com"
-                  class="text-gray-600 hover:text-gray-800 text-sm"
-                  >tamuprakash499@gmail.com</a
-                >
-              </div>
-
-              <div class="flex items-center space-x-2">
-                <i class="fa-solid fa-phone text-gray-600"></i>
-                <a href="tel:+977 9856028827" class="text-gray-600 text-sm">
-                  +977 985-6028827
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-        <!-- End Upper Header -->
-      </div>
-      <!-- End Row2 -->
-
-      <!-- Navigation -->
-      <nav id="nav">
-        <ul
-          id="navlist"
-          class="sf-menu bg-[#31CEC3] p-4 hidden clearfix md:flex items-center justify-center gap-5 text-xl text-white font-serif"
+        <button
+          type="button"
+          class="menu-toggle"
+          data-menu-toggle
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          aria-label="Toggle navigation menu"
         >
-          <li><a href="../index.html">Home</a></li>
-          <li><a href="./about.html">About Us</a></li>
-          <li><a href="accommotation-list.html">Accommodation</a></li>
-          <li class="current"><a href="gallery.html">Gallery</a></li>
-          <li><a href="testimonials.html">Testimonials</a></li>
-
-          <li><a href="contact.html">Contact Us</a></li>
-        </ul>
-        <div class="md:hidden parent">
-          <div
-            class="flex items-center justify-end text-2xl font-bold bg-[#31CEC3] p-4"
+          <svg data-icon-open class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+          <svg
+            data-icon-close
+            class="icon"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+            hidden
           >
-            <button onclick="toggle()"><i class="fa-solid fa-bars"></i></button>
-          </div>
-          <div id="right" class="child">
-            <ul>
-              <li><a href="index.html">Home</a></li>
-              <li><a href="./about.html">About Us</a></li>
-              <li><a href="accommotation-list.html">Accommodation</a></li>
-              <li class="responsive-current">
-                <a href="gallery.html">Gallery</a>
-              </li>
-              <li><a href="testimonials.html">Testimonials</a></li>
-
-              <li><a href="contact.html">Contact Us</a></li>
-            </ul>
-          </div>
-        </div>
-      </nav>
-      <!-- Navigation -->
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
     </header>
-    <main class="bg-gray-100">
-      <div class="container mx-auto px-4 py-8">
-        <h1 class="text-3xl font-bold mb-8 text-center">Media Gallery</h1>
 
-        <div
-          id="gallery-grid"
-          class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6"
-        >
-          <!-- Items will be dynamically inserted here -->
+    <div id="mobile-nav" class="mobile-drawer" data-mobile-drawer>
+      <ul class="mobile-nav-list">
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./about.html">About</a></li>
+        <li><a href="./accommotation-list.html">Accommodation</a></li>
+        <li><a href="./gallery.html" aria-current="page">Gallery</a></li>
+        <li><a href="./testimonials.html">Testimonials</a></li>
+        <li><a href="./contact.html">Contact</a></li>
+      </ul>
+      <div class="mobile-drawer-footer">
+        <a href="tel:+9779856028827" class="header-phone">+977 985-6028827</a>
+        <a href="./contact.html" class="btn btn-primary">Book a stay</a>
+      </div>
+    </div>
+
+    <main>
+      <section class="page-header">
+        <div class="container">
+          <div class="page-header-inner reveal">
+            <p class="place-signature">Photo and video archive</p>
+            <h1 class="page-title">Life in Tangting</h1>
+            <p class="subhead">
+              Mornings facing the peaks, shared dal bhat tables, courtyard bonfires, and guests who have passed through our home
+            </p>
+          </div>
         </div>
+      </section>
 
-        <!-- View More Button -->
-        <div class="text-center mt-12">
+      <section class="section">
+        <div class="container">
+          <div class="filter-bar">
+            <div class="filter-tabs" role="tablist" aria-label="Filter media">
+              <button
+                type="button"
+                class="filter-tab is-active"
+                role="tab"
+                aria-selected="true"
+                data-filter="all"
+              >
+                <span>All</span>
+                <span class="mono" data-count-all>0</span>
+              </button>
+              <button
+                type="button"
+                class="filter-tab"
+                role="tab"
+                aria-selected="false"
+                data-filter="image"
+              >
+                <span>Photos</span>
+                <span class="mono" data-count-image>0</span>
+              </button>
+              <button
+                type="button"
+                class="filter-tab"
+                role="tab"
+                aria-selected="false"
+                data-filter="video"
+              >
+                <span>Videos</span>
+                <span class="mono" data-count-video>0</span>
+              </button>
+            </div>
+            <p id="gallery-status" class="mono" style="color: var(--ink-muted)">
+              Showing 0 of 0
+            </p>
+          </div>
+
+          <div id="gallery-grid" class="gallery-grid">
+            <!-- Populated dynamically -->
+          </div>
+
+          <div class="gallery-load-more">
+            <button type="button" id="view-more-btn" class="btn btn-secondary">
+              Load more
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Lightbox for full-size photo inspection -->
+    <div
+      id="lightbox"
+      class="lightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Photo viewer"
+    >
+      <div class="lightbox-bar">
+        <span id="lightbox-caption" class="mono" style="color: var(--ink-on-dark-secondary)">
+          Photo
+        </span>
+        <div style="display: flex; align-items: center; gap: 8px">
           <button
-            id="view-more-btn"
-            class="bg-[#31CEC3] hover:bg-[#2ab6ac] text-white font-semibold py-3 px-8 rounded-lg transition duration-300 ease-in-out transform hover:scale-105"
+            type="button"
+            id="lightbox-prev"
+            class="lightbox-btn"
+            aria-label="Previous photo"
           >
-            View More
+            <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+              <line x1="19" y1="12" x2="5" y2="12" />
+              <polyline points="12 19 5 12 12 5" />
+            </svg>
+          </button>
+          <button
+            type="button"
+            id="lightbox-next"
+            class="lightbox-btn"
+            aria-label="Next photo"
+          >
+            <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12" />
+              <polyline points="12 5 19 12 12 19" />
+            </svg>
+          </button>
+          <button
+            type="button"
+            id="lightbox-close"
+            class="lightbox-btn"
+            aria-label="Close photo viewer"
+          >
+            <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18" />
+              <line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
           </button>
         </div>
       </div>
-    </main>
 
-    <footer class="bg-gray-900 text-gray-300">
-      <div class="container mx-auto px-4 py-8">
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-          <!-- Contact Information -->
-          <div class="space-y-4">
-            <h3 class="text-xl font-semibold text-white mb-4">
-              Tangting Holiday and Gurung Home
-            </h3>
-            <div class="space-y-2">
-              <p class="flex items-start">
-                <svg
-                  class="w-5 h-5 mt-1 mr-2"
-                  fill="none"
-                  stroke="currentColor"
-                  viewBox="0 0 24 24"
-                >
-                  <path
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    stroke-width="2"
-                    d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"
-                  />
-                  <path
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    stroke-width="2"
-                    d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"
-                  />
-                </svg>
-                <span> Madi Rural Municipality<br />Tangting, Kaski-02</span>
-              </p>
-              <p class="flex items-center">
-                <svg
-                  class="w-5 h-5 mr-2"
-                  fill="none"
-                  stroke="currentColor"
-                  viewBox="0 0 24 24"
-                >
-                  <path
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    stroke-width="2"
-                    d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"
-                  />
-                </svg>
+      <div class="lightbox-stage">
+        <img id="lightbox-img" src="" alt="" />
+      </div>
+
+      <div class="lightbox-bar" style="justify-content: center">
+        <span id="lightbox-counter" class="mono" style="color: var(--ink-on-dark-muted)">
+          01 / 01
+        </span>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-main">
+          <div class="footer-brand">
+            <p class="footer-brand-title">Tangting Holiday and Gurung Home</p>
+            <p class="mono" style="color: var(--ink-on-dark-muted)">
+              28.33° N, 84.11° E · Madi-02, Tangting, Kaski
+            </p>
+            <ul class="footer-list" style="margin-top: 4px">
+              <li>
                 <a
-                  href="tel:+977 9856028827"
-                  class="flex items-center justify-center gap-2 font-semibold"
+                  href="https://maps.app.goo.gl/FwYaszjDjk2MNGN49"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="footer-contact-row"
                 >
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                  <span>Madi Rural Municipality Ward No. 2, Tangting, Kaski, Nepal</span>
+                </a>
+              </li>
+              <li>
+                <a href="tel:+9779856028827" class="footer-contact-row tabular">
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                    />
+                  </svg>
                   <span>+977 985-6028827</span>
                 </a>
-              </p>
-              <p class="flex items-center">
-                <svg
-                  class="w-5 h-5 mr-2"
-                  fill="none"
-                  stroke="currentColor"
-                  viewBox="0 0 24 24"
-                >
-                  <path
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    stroke-width="2"
-                    d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
-                  />
-                </svg>
-                <span> tamuprakash499@gmail.com</span>
-              </p>
-            </div>
-          </div>
-
-          <!-- Quick Links -->
-          <div>
-            <h4 class="text-white text-lg font-semibold mb-4">Quick Links</h4>
-            <ul class="grid grid-cols-2 gap-2">
-              <li>
-                <a
-                  href="#"
-                  class="hover:text-white transition-colors duration-300"
-                  >About Us</a
-                >
               </li>
               <li>
-                <a
-                  href="#"
-                  class="hover:text-white transition-colors duration-300"
-                  >Our Rooms</a
-                >
-              </li>
-              <li>
-                <a
-                  href="#"
-                  class="hover:text-white transition-colors duration-300"
-                  >Services</a
-                >
-              </li>
-              <li>
-                <a
-                  href="#"
-                  class="hover:text-white transition-colors duration-300"
-                  >Contact</a
-                >
+                <a href="mailto:tamuprakash499@gmail.com" class="footer-contact-row">
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="2" y="4" width="20" height="16" rx="2" />
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                  </svg>
+                  <span>tamuprakash499@gmail.com</span>
+                </a>
               </li>
             </ul>
           </div>
+
+          <div>
+            <h2 class="footer-heading">Explore</h2>
+            <ul class="footer-list">
+              <li><a href="./index.html">Home</a></li>
+              <li><a href="./about.html">About us</a></li>
+              <li><a href="./accommotation-list.html">Accommodation</a></li>
+              <li><a href="./gallery.html">Gallery</a></li>
+              <li><a href="./testimonials.html">Testimonials</a></li>
+              <li><a href="./contact.html">Contact</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h2 class="footer-heading">Guest information</h2>
+            <ul class="footer-list">
+              <li>
+                <a
+                  href="./assets/pdfs/Terms%20and%20Conditions.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Terms and conditions (PDF)
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://maps.app.goo.gl/FwYaszjDjk2MNGN49"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Location on Google Maps
+                </a>
+              </li>
+              <li>
+                <a href="tel:+9779846040974" class="tabular">
+                  Alternate line: +977 984-6040974
+                </a>
+              </li>
+            </ul>
+            <p class="caption" style="color: var(--ink-on-dark-muted); margin-top: 20px">
+              Call directly for current room and meal rates
+            </p>
+          </div>
         </div>
 
-        <!-- Copyright and Pricing -->
-        <div class="border-t border-gray-800 mt-8 pt-6 text-sm text-center">
-          <p class="mb-2 text-yellow-400 font-semibold">
-            For Pricing Details, Call Us Now!
-          </p>
-          <p>&copy; 2025 Luxury Hotel & Spa. All rights reserved.</p>
+        <div class="footer-bottom">
+          <p>&copy; 2026 Tangting Holiday and Gurung Home</p>
+          <p>Madi Rural Municipality, Tangting, Kaski-02</p>
         </div>
       </div>
     </footer>
+
     <script>
-      // Generate media data (mix of images and videos) - Numbered images first
-      const mediaItems = [];
+      (function () {
+        const titledNumbered = {
+          7: "Visiting guests",
+          8: "Village gathering",
+          10: "Morning tea facing the peaks",
+          13: "Community work",
+          24: "Evening courtyard bonfire",
+          25: "Breakfast overlooking the ridge",
+          26: "Below the Annapurna range",
+          28: "Marigold welcome",
+          50: "Guest farewell garlands",
+        };
 
-      // Add numbered images from 7.jpg to 61.jpg first
-      for (let i = 7; i <= 61; i++) {
-        mediaItems.push({
-          type: "image",
-          url: `./assets/images/${i}.jpg`,
-          title: ``,
+        const mediaItems = [
+          { type: "image", url: "./assets/images/about.jpg", title: "Terraced Tangting village" },
+          { type: "image", url: "./assets/images/10.jpg", title: titledNumbered[10] },
+          { type: "image", url: "./assets/images/homeSlider1.jpg", title: "Stone house and slate roof" },
+          { type: "image", url: "./assets/images/24.jpg", title: titledNumbered[24] },
+          { type: "image", url: "./assets/images/image1002.jpg", title: "Dinner table" },
+          { type: "image", url: "./assets/images/26.jpg", title: titledNumbered[26] },
+          { type: "image", url: "./assets/images/image1001.jpg", title: "Group photo" },
+          { type: "image", url: "./assets/images/image1003.jpg", title: "Moments before goodbye" },
+          { type: "image", url: "./assets/images/1004.jpg", title: "Evening welcome" },
+          { type: "image", url: "./assets/images/gallery1.jpg", title: "Our guests" },
+          { type: "image", url: "./assets/images/gallery2.jpg", title: "International visitors" },
+          { type: "image", url: "./assets/images/gallery3.jpg", title: "Trail companions" },
+          { type: "video", url: "./assets/videos/video1.mp4", title: "Guests enjoying the stay" },
+          { type: "video", url: "./assets/videos/video2.mp4", title: "Courtyard refreshments" },
+          { type: "video", url: "./assets/videos/video3.mp4", title: "Evening gathering" },
+          { type: "video", url: "./assets/videos/video4.mp4", title: "Traditional dance" },
+          { type: "video", url: "./assets/videos/video5.mp4", title: "Homestay courtyard" },
+          { type: "video", url: "./assets/videos/video6.mp4", title: "Around the house" },
+          { type: "video", url: "./assets/videos/video7.mp4", title: "Evening scenes" },
+          { type: "video", url: "./assets/videos/video8.mp4", title: "Welcoming guests" },
+          { type: "video", url: "./assets/videos/video9.mp4", title: "Village moments" },
+        ];
+
+        const includedNumbered = new Set([10, 24, 26]);
+        for (let i = 7; i <= 61; i++) {
+          if (includedNumbered.has(i)) continue;
+          mediaItems.push({
+            type: "image",
+            url: `./assets/images/${i}.jpg`,
+            title: titledNumbered[i] || "",
+          });
+        }
+
+        const grid = document.getElementById("gallery-grid");
+        const viewMoreBtn = document.getElementById("view-more-btn");
+        const statusEl = document.getElementById("gallery-status");
+        const filterTabs = Array.from(document.querySelectorAll("[data-filter]"));
+
+        const allCount = mediaItems.length;
+        const imageCount = mediaItems.filter((item) => item.type === "image").length;
+        const videoCount = mediaItems.filter((item) => item.type === "video").length;
+
+        document.querySelector("[data-count-all]").textContent = allCount;
+        document.querySelector("[data-count-image]").textContent = imageCount;
+        document.querySelector("[data-count-video]").textContent = videoCount;
+
+        let activeFilter = "all";
+        let currentIndex = 0;
+        const itemsPerLoad = 12;
+
+        function getFilteredItems() {
+          if (activeFilter === "all") return mediaItems;
+          return mediaItems.filter((item) => item.type === activeFilter);
+        }
+
+        // Lightbox state
+        const lightbox = document.getElementById("lightbox");
+        const lightboxImg = document.getElementById("lightbox-img");
+        const lightboxCaption = document.getElementById("lightbox-caption");
+        const lightboxCounter = document.getElementById("lightbox-counter");
+        let lightboxImages = [];
+        let lightboxIndex = 0;
+
+        function openLightbox(url) {
+          lightboxImages = getFilteredItems().filter((item) => item.type === "image");
+          const idx = lightboxImages.findIndex((item) => item.url === url);
+          lightboxIndex = idx >= 0 ? idx : 0;
+          renderLightbox();
+          lightbox.classList.add("is-open");
+          document.body.style.overflow = "hidden";
+          document.getElementById("lightbox-close").focus();
+        }
+
+        function closeLightbox() {
+          lightbox.classList.remove("is-open");
+          document.body.style.overflow = "";
+        }
+
+        function renderLightbox() {
+          const item = lightboxImages[lightboxIndex];
+          if (!item) return;
+          lightboxImg.src = item.url;
+          lightboxImg.alt = item.title || "Tangting Holiday and Gurung Home photograph";
+          lightboxCaption.textContent = item.title || "Tangting Holiday and Gurung Home";
+          lightboxCounter.textContent = `${String(lightboxIndex + 1).padStart(2, "0")} / ${String(
+            lightboxImages.length
+          ).padStart(2, "0")}`;
+        }
+
+        document.getElementById("lightbox-close").addEventListener("click", closeLightbox);
+        document.getElementById("lightbox-prev").addEventListener("click", () => {
+          lightboxIndex = (lightboxIndex - 1 + lightboxImages.length) % lightboxImages.length;
+          renderLightbox();
         });
-      }
+        document.getElementById("lightbox-next").addEventListener("click", () => {
+          lightboxIndex = (lightboxIndex + 1) % lightboxImages.length;
+          renderLightbox();
+        });
+        lightbox.addEventListener("click", (event) => {
+          if (event.target === lightbox) closeLightbox();
+        });
+        document.addEventListener("keydown", (event) => {
+          if (!lightbox.classList.contains("is-open")) return;
+          if (event.key === "Escape") closeLightbox();
+          if (event.key === "ArrowLeft") {
+            lightboxIndex = (lightboxIndex - 1 + lightboxImages.length) % lightboxImages.length;
+            renderLightbox();
+          }
+          if (event.key === "ArrowRight") {
+            lightboxIndex = (lightboxIndex + 1) % lightboxImages.length;
+            renderLightbox();
+          }
+        });
 
-      // Then add the existing media items
-      mediaItems.push(
-        {
-          type: "image",
-          url: "./assets/images/image1001.jpg",
-          title: "Group Photo",
-        },
-        {
-          type: "image",
-          url: "./assets/images/image1002.jpg",
-          title: "Dinner Time",
-        },
-        {
-          type: "image",
-          url: "./assets/images/image1003.jpg",
-          title: "Moments Before Goodbye",
-        },
-        {
-          type: "image",
-          url: "./assets/images/gallery1.jpg",
-          title: "Our Guests",
-        },
-        {
-          type: "image",
-          url: "./assets/images/gallery2.jpg",
-          title: "Foreigners",
-        },
-        {
-          type: "video",
-          url: "./assets/videos/video1.mp4",
-          title: "People Enjoying",
-        },
-        {
-          type: "image",
-          url: "./assets/images/gallery3.jpg",
-          title: "Selfie",
-        },
-        {
-          type: "image",
-          url: "./assets/images/1.jpg",
-          title: "Tika",
-        },
-        {
-          type: "video",
-          url: "./assets/videos/video2.mp4",
-          title: "Refreshment",
-        },
-        {
-          type: "image",
-          url: "./assets/images/2.jpg",
-          title: "Guests leaving",
-        },
-        {
-          type: "image",
-          url: "./assets/images/3.jpg",
-          title: "Group Time",
-        },
-        {
-          type: "image",
-          url: "./assets/images/4.jpg",
-          title: "Chill",
-        },
-        {
-          type: "video",
-          url: "./assets/videos/video3.mp4",
-          title: "Evening Events",
-        },
-        {
-          type: "image",
-          url: "./assets/images/5.jpg",
-          title: "Group Photo",
-        },
-        {
-          type: "image",
-          url: "./assets/images/6.jpg",
-          title: "Small Little Guests",
-        },
-        {
-          type: "image",
-          url: "./assets/images/7.jpg",
-          title: "Foreigner Guests",
-        },
-        {
-          type: "image",
-          url: "./assets/images/8.jpg",
-          title: "Game Time",
-        },
-        {
-          type: "video",
-          url: "./assets/videos/video4.mp4",
-          title: "Dance Time",
-        },
-        {
-          type: "image",
-          url: "./assets/images/13.jpg",
-          title: "Social Work",
-        },
-        {
-          type: "video",
-          url: "./assets/videos/video5.mp4",
-          title: "Hotel Lobby",
-        },
-        {
-          type: "video",
-          url: "./assets/videos/video6.mp4",
-          title: "Hotel Lobby",
-        },
-        {
-          type: "video",
-          url: "./assets/videos/video7.mp4",
-          title: "Hotel Lobby",
-        },
-        {
-          type: "video",
-          url: "./assets/videos/video8.mp4",
-          title: "Welcoming",
-        }
-      );
+        function createMediaCard(item) {
+          const card = document.createElement("article");
+          card.className = "card media-card is-entering";
 
-      let currentIndex = 0;
-      const itemsPerLoad = 4;
-      const galleryGrid = document.getElementById("gallery-grid");
-      const viewMoreBtn = document.getElementById("view-more-btn");
+          if (item.type === "image") {
+            const altText = item.title || "Life at Tangting Holiday and Gurung Home";
+            card.innerHTML = `
+              <div class="media-frame">
+                <button type="button" class="media-trigger" aria-label="View full photo: ${altText}">
+                  <img src="${item.url}" alt="${altText}" loading="lazy" />
+                </button>
+              </div>
+              ${
+                item.title
+                  ? `<div class="media-caption"><span>${item.title}</span><span class="mono" style="color: var(--ink-muted)">Photo</span></div>`
+                  : ""
+              }
+            `;
+            card.querySelector(".media-trigger").addEventListener("click", () => {
+              openLightbox(item.url);
+            });
+          } else {
+            card.innerHTML = `
+              <div class="media-frame">
+                <video controls preload="metadata">
+                  <source src="${item.url}" type="video/mp4" />
+                </video>
+              </div>
+              <div class="media-caption">
+                <span>${item.title || "Homestay video"}</span>
+                <span class="mono" style="color: var(--ink-muted)">Video</span>
+              </div>
+            `;
+          }
 
-      function createMediaCard(item) {
-        const card = document.createElement("div");
-        card.className =
-          "bg-white rounded-lg overflow-hidden shadow-md opacity-0 transform translate-y-4 transition-all duration-500";
-
-        if (item.type === "image") {
-          card.innerHTML = `
-                    <img src="${item.url}" alt="${
-                      item.title.length === 0 ? "" : `${item.title}`
-                    }" class="w-full h-48 object-cover">
-                    <div class="p-4">
-                        <h3 class="font-semibold">${
-                          item.title.length === 0 ? "" : `${item.title}`
-                        }</h3>
-                    </div>
-                `;
-        } else {
-          card.innerHTML = `
-                    <video class="w-full h-48 object-cover" controls>
-                        <source src="${item.url}" type="video/mp4">
-                        Your browser does not support the video tag.
-                    </video>
-                    <div class="p-4">
-                        <h3 class="font-semibold">${item.title || ""}</h3>
-                    </div>
-                `;
+          return card;
         }
 
-        return card;
-      }
+        function loadMoreItems() {
+          const list = getFilteredItems();
+          const endIndex = Math.min(currentIndex + itemsPerLoad, list.length);
 
-      function loadMoreItems() {
-        const endIndex = Math.min(
-          currentIndex + itemsPerLoad,
-          mediaItems.length,
-        );
+          for (let i = currentIndex; i < endIndex; i++) {
+            const card = createMediaCard(list[i]);
+            grid.appendChild(card);
+            const stagger = Math.min(i - currentIndex, 5) * 45;
+            window.setTimeout(() => {
+              card.classList.remove("is-entering");
+            }, stagger + 20);
+          }
 
-        for (let i = currentIndex; i < endIndex; i++) {
-          const card = createMediaCard(mediaItems[i]);
-          galleryGrid.appendChild(card);
-
-          // Trigger animation for new cards
-          setTimeout(
-            () => {
-              card.classList.remove("opacity-0", "translate-y-4");
-            },
-            100 * (i - currentIndex),
-          );
+          currentIndex = endIndex;
+          statusEl.textContent = `Showing ${currentIndex} of ${list.length}`;
+          viewMoreBtn.hidden = currentIndex >= list.length;
         }
 
-        currentIndex = endIndex;
+        filterTabs.forEach((tab) => {
+          tab.addEventListener("click", () => {
+            activeFilter = tab.dataset.filter;
+            filterTabs.forEach((t) => {
+              const active = t === tab;
+              t.classList.toggle("is-active", active);
+              t.setAttribute("aria-selected", String(active));
+            });
+            grid.innerHTML = "";
+            currentIndex = 0;
+            loadMoreItems();
+          });
+        });
 
-        // Hide button if all items are shown
-        if (currentIndex >= mediaItems.length) {
-          viewMoreBtn.style.display = "none";
-        }
-      }
-
-      // Add click event listener to the View More button
-      viewMoreBtn.addEventListener("click", loadMoreItems);
-
-      // Load initial items
-      loadMoreItems();
+        viewMoreBtn.addEventListener("click", loadMoreItems);
+        loadMoreItems();
+      })();
     </script>
     <script src="./script/responsive.js"></script>
   </body>
