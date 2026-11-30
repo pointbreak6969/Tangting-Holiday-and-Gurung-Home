@@ -10,8 +10,13 @@
       drawer.classList.toggle("is-open", isOpen);
       toggleBtn.setAttribute("aria-expanded", String(isOpen));
       if (openIcon && closeIcon) {
-        openIcon.hidden = isOpen;
-        closeIcon.hidden = !isOpen;
+        if (isOpen) {
+          openIcon.setAttribute("hidden", "");
+          closeIcon.removeAttribute("hidden");
+        } else {
+          openIcon.removeAttribute("hidden");
+          closeIcon.setAttribute("hidden", "");
+        }
       }
     };
 

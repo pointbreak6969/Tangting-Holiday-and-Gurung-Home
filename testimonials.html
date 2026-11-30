@@ -97,11 +97,25 @@
       <section class="page-header">
         <div class="container">
           <div class="page-header-inner reveal">
-            <p class="place-signature">Guestbook · 10 notes</p>
+            <p class="place-signature">Google reviews · 4.8 / 5.0 across 128 reviews</p>
             <h1 class="page-title">What our guests remember</h1>
             <p class="subhead">
-              Notes shared by travelers who stayed with our family in Tangting village
+              Real guest reviews from Google for Tangting Holiday and Gurung Home — click any review to open it directly on Google
             </p>
+            <div style="padding-top: 4px">
+              <a
+                href="https://www.google.com/maps/place/Tangting+Holiday+and+Gurung+Home/@28.3309776,81.66996,8z/data=!4m8!3m7!1s0x39959b8c310534ef:0x24896eba80dbbc5!8m2!3d28.330962!4d84.1090099!9m1!1b1!16s%2Fg%2F11hyxqjzlm?hl=en"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-link"
+              >
+                <span>Read all 128 reviews on Google</span>
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7" />
+                  <polyline points="7 7 17 7 17 17" />
+                </svg>
+              </a>
+            </div>
           </div>
         </div>
       </section>
@@ -114,7 +128,7 @@
 
           <div class="gallery-load-more">
             <button type="button" id="view-more-btn" class="btn btn-secondary">
-              Load more notes
+              Load more reviews
             </button>
           </div>
 
@@ -235,66 +249,111 @@
 
     <script>
       (function () {
-        const testimonials = [
+        const googleReviews = [
           {
-            name: "Sarah and Michael",
-            origin: "Australia",
-            text: "Waking up to the sunrise views across the mountain ridges was unforgettable. The traditional Nepali meals prepared by the family were authentic and generous. We felt genuinely welcomed and cared for throughout our stay.",
+            name: "Raju Neupane",
+            date: "a month ago",
             rating: "5.0",
+            url: "https://share.google/5sdZijqs1tOArAGCZ",
+            text: "My stay at Tangting Holiday and Gurung Home was a truly memorable experience. What I loved most was the peaceful atmosphere, beautiful surroundings, and the warm hospitality that made me feel genuinely welcomed.\n\nThe place offers a wonderful opportunity to experience the natural beauty and authentic village lifestyle of Tangting. Waking up to the fresh mountain air, enjoying the quiet surroundings, and spending time with the local Gurung community made the stay feel very special.\n\nI would definitely recommend Tangting Holiday and Gurung Home to anyone looking for a peaceful, authentic, and refreshing stay in the mountains. I would love to visit again.",
           },
           {
-            name: "James",
-            origin: "United Kingdom",
-            text: "Hiking trails around Tangting offered some of the finest mountain scenery I have experienced. The local guides were knowledgeable about sharing their culture, and the hospitality of the Gurung family made us feel at home.",
+            name: "Rohan Dahal",
+            date: "9 months ago",
             rating: "5.0",
+            url: "https://share.google/ecYQ2hsBSxzoUnPJu",
+            text: "Tangting Holiday and Gurung Home gave us a truly warm and humble hospitality experience in the lap of the Himalayas. The host family was very kind and welcoming, treating us like their own guests. The stay was simple and clean, with tasty local Gurung food. We also learned about Tangting village life and culture. With beautiful Himalayan views and heartfelt hospitality, it was a peaceful and meaningful visit.",
           },
           {
-            name: "Emma and family",
-            origin: "Germany",
-            text: "Our children loved the village hikes and the warm atmosphere. Home-cooked dal bhat was a daily highlight, and learning about local traditions from our hosts made the trip meaningful for the whole family.",
+            name: "Leanne",
+            date: "4 weeks ago",
             rating: "5.0",
+            url: "https://share.google/1BOwzXFP5KaxmIQgO",
+            text: "Thank you for hosting me in Tangting. I couldn't find a place to stay and they were so kind to clear a room for me. Beautiful views and good food. Their son also showed me the waterfall and the village in the evening.",
           },
           {
-            name: "David",
-            origin: "Canada",
-            text: "As a solo traveler, I valued the warmth and ease I felt at Tangting. Early morning tea with clear valley views followed by hearty breakfasts started every day well, and the nearby trails were quiet and rewarding.",
+            name: "mj j",
+            date: "a year ago",
             rating: "5.0",
+            url: "https://share.google/jLO3cwCwf2WoONkt8",
+            text: "Everything you need is here. Mito food, warm living room, nice tea. When we were here there was fog with mist but also beautiful and mystic nature you can enjoy anyway. Feeling like home to stay. We could stay in quiet room, had relaxing time after trekking from Sikles.",
           },
           {
-            name: "Maria",
-            origin: "Spain",
-            text: "The quiet surroundings and starry nights were memorable. Evening stories from the family about local folklore and fresh vegetables from their garden turned our stay into a genuine cultural exchange.",
+            name: "charlie cake",
+            date: "3 weeks ago",
             rating: "5.0",
+            url: "https://share.google/JIi9XcyF9uJzFt3Yn",
+            text: "We had a fantastic stay in this guesthouse. The owners were really nice and once again the food was great. It's quiet and the views are incredible. I'd recommend it to anyone planning a trip to Tangting.",
           },
           {
-            name: "Robert and Jennifer",
-            origin: "United States",
-            text: "From the moment we arrived, we were treated like family. Morning photography light across the ridges was remarkable, and our hosts patiently helped us navigate local trails between hearty home-cooked meals.",
+            name: "Frank Corkhill",
+            date: "a month ago",
             rating: "5.0",
+            url: "https://share.google/QeYCrNEhA6qe7CDkA",
+            text: "Amazing hospitality I was very well looked after. The beds were very comfy, highly recommend staying here.",
           },
           {
-            name: "Lisa",
-            origin: "Netherlands",
-            text: "The kindness of everyone in Tangting made our trekking holiday special. The traditional architecture blends naturally with the hillside, and watching sunrise over the Annapurna range with local tea stays with me.",
+            name: "Tom Giles",
+            date: "Edited a year ago",
             rating: "5.0",
+            url: "https://share.google/gsCMrt4QyTAs5hKJO",
+            text: "The best place in Nepal. Very welcoming, incredible Nepalese food and fantastic location.",
           },
           {
-            name: "Thomas",
-            origin: "Switzerland",
-            text: "A steady balance of adventure and rest. The hiking routes challenged us just enough, and cozy evenings by the fire with homemade snacks made the family's connection to their land clear.",
-            rating: "5.0",
+            name: "Ram Krishna Koirala",
+            date: "4 years ago",
+            rating: "4.0",
+            url: "https://share.google/7dPCoJtaGKFHpRDSh",
+            text: "Experience of proper homestay, great hospitality, peaceful environment, healthy food and excellent cultural performances. Whole team enjoyed the stay to the max.",
           },
           {
-            name: "Anita",
-            origin: "India",
-            text: "As a vegetarian, I was delighted by the variety of traditional Nepali dishes cooked fresh for me. Morning views from the deck across the valley were peaceful, and our hosts took genuine care of every detail.",
+            name: "Niraj Acharya",
+            date: "a year ago",
             rating: "5.0",
+            url: "https://share.google/2d5KdaYTvofCpJmRw",
+            text: "Very hospitable owner, feels like home. Best food and very affordable package.",
           },
           {
-            name: "Carlos and Sofia",
-            origin: "Mexico",
-            text: "The cultural exchange with the local community was the highlight of our Nepal trip. From daily village life to cooking lessons and sunrise walks, every part of the visit felt grounded and real.",
+            name: "ANISH B.K.",
+            date: "a month ago",
             rating: "5.0",
+            url: "https://share.google/olQQZETkvKBYG1MFF",
+            text: "This hotel is amazing for the stay. If anyone is coming here please you should visit this place for the amazing hospitality and healthy food.",
+          },
+          {
+            name: "Angchiri Sherpa",
+            date: "2 weeks ago",
+            rating: "5.0",
+            url: "https://share.google/qPdOcmdWFTIDyhYdJ",
+            text: "Dede there take good care of us. Love the morning breakfast. Will definitely visit again.",
+          },
+          {
+            name: "keshab paudel",
+            date: "5 years ago",
+            rating: "5.0",
+            url: "https://share.google/f9f5eKgWB1BW2UHHF",
+            text: "A place where you will really experience the divine light welcoming you all from heart, yes coincidently his name is Light (Prakash) as well. I would praise everything over there from welcoming, serving, attachment and farewell. Many thanks for the experience of last visit.",
+          },
+          {
+            name: "Tharuz Ajay",
+            date: "3 weeks ago",
+            rating: "5.0",
+            url: "https://share.google/W7Uqz7CCMfvRlIneY",
+            text: "Very good lodge and owner is very helpful.",
+          },
+          {
+            name: "Prashant Sunar",
+            date: "a month ago",
+            rating: "5.0",
+            url: "https://share.google/nq6Vvzw4PibwJlzUK",
+            text: "Very good, friendly uncle aunti.",
+          },
+          {
+            name: "Kush Bahadur Pariyar",
+            date: "3 months ago",
+            rating: "5.0",
+            url: "https://share.google/ORngL4jMrg1T9E8Jm",
+            text: "Good hotel of Tangting. Good hospitality.",
           },
         ];
 
@@ -304,15 +363,19 @@
         const perLoad = 6;
 
         function createCard(item, idx) {
-          const card = document.createElement("article");
-          card.className = "card review-card is-entering";
+          const card = document.createElement("a");
+          card.className = "card review-card review-card--link is-entering";
+          card.href = item.url;
+          card.target = "_blank";
+          card.rel = "noopener noreferrer";
+          card.setAttribute("aria-label", `Read ${item.name}'s review on Google`);
           const num = String(idx + 1).padStart(2, "0");
 
           card.innerHTML = `
             <div class="review-head">
               <div>
                 <h2 class="review-author">${item.name}</h2>
-                <p class="caption">${item.origin}</p>
+                <p class="caption">${item.date}</p>
               </div>
               <div class="review-rating">
                 <span>${num}</span>
@@ -321,14 +384,24 @@
               </div>
             </div>
             <p class="review-body">${item.text}</p>
+            <div class="review-foot">
+              <span class="caption">Google review</span>
+              <span class="review-source">
+                <span>Open on Google</span>
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7" />
+                  <polyline points="7 7 17 7 17 17" />
+                </svg>
+              </span>
+            </div>
           `;
           return card;
         }
 
         function loadTestimonials() {
-          const endIndex = Math.min(currentIndex + perLoad, testimonials.length);
+          const endIndex = Math.min(currentIndex + perLoad, googleReviews.length);
           for (let i = currentIndex; i < endIndex; i++) {
-            const card = createCard(testimonials[i], i);
+            const card = createCard(googleReviews[i], i);
             grid.appendChild(card);
             const stagger = Math.min(i - currentIndex, 5) * 45;
             window.setTimeout(() => {
@@ -337,7 +410,7 @@
           }
 
           currentIndex = endIndex;
-          viewMoreBtn.hidden = currentIndex >= testimonials.length;
+          viewMoreBtn.hidden = currentIndex >= googleReviews.length;
         }
 
         viewMoreBtn.addEventListener("click", loadTestimonials);

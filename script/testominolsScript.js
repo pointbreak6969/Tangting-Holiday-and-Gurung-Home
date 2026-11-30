@@ -1,28 +1,44 @@
 (function () {
-  const featuredNotes = [
+  const featuredReviews = [
     {
-      author: "Sarah and Michael",
-      origin: "Australia",
+      author: "Raju Neupane",
+      date: "a month ago",
+      rating: "5.0",
+      url: "https://share.google/5sdZijqs1tOArAGCZ",
       content:
-        "Waking up to the sunrise views across the mountain ridges was unforgettable. The traditional Nepali meals prepared by the family were authentic and generous, and we felt genuinely welcomed throughout our stay.",
+        "My stay at Tangting Holiday and Gurung Home was a truly memorable experience. What I loved most was the peaceful atmosphere, beautiful surroundings, and the warm hospitality that made me feel genuinely welcomed. Waking up to the fresh mountain air, enjoying the quiet surroundings, and spending time with the local Gurung community made the stay feel very special.",
     },
     {
-      author: "Lisa",
-      origin: "Netherlands",
+      author: "Rohan Dahal",
+      date: "9 months ago",
+      rating: "5.0",
+      url: "https://share.google/ecYQ2hsBSxzoUnPJu",
       content:
-        "The traditional stone architecture blends naturally into the hillside. Watching sunrise over the Annapurna range while drinking locally grown tea is a memory I will keep for a long time.",
+        "Tangting Holiday and Gurung Home gave us a truly warm and humble hospitality experience in the lap of the Himalayas. The host family was very kind and welcoming, treating us like their own guests. The stay was simple and clean, with tasty local Gurung food. With beautiful Himalayan views and heartfelt hospitality, it was a peaceful and meaningful visit.",
     },
     {
-      author: "Thomas",
-      origin: "Switzerland",
+      author: "Leanne",
+      date: "4 weeks ago",
+      rating: "5.0",
+      url: "https://share.google/1BOwzXFP5KaxmIQgO",
       content:
-        "A calm balance of day hikes and rest. The village trails challenged us just enough, and the quiet evenings by the fire with homemade snacks made Tangting feel like a second home.",
+        "Thank you for hosting me in Tangting. I couldn't find a place to stay and they were so kind to clear a room for me. Beautiful views and good food. Their son also showed me the waterfall and the village in the evening.",
     },
     {
-      author: "David",
-      origin: "Canada",
+      author: "mj j",
+      date: "a year ago",
+      rating: "5.0",
+      url: "https://share.google/jLO3cwCwf2WoONkt8",
       content:
-        "As a solo traveler, I valued the warmth and ease at the homestay. Early morning tea overlooking the valley followed by a hearty breakfast started every day well.",
+        "Everything you need is here. Mito food, warm living room, nice tea. When we were here there was fog with mist but also beautiful and mystic nature you can enjoy anyway. Feeling like home to stay. We could stay in a quiet room, had relaxing time after trekking from Sikles.",
+    },
+    {
+      author: "Tom Giles",
+      date: "Edited a year ago",
+      rating: "5.0",
+      url: "https://share.google/gsCMrt4QyTAs5hKJO",
+      content:
+        "The best place in Nepal. Very welcoming, incredible Nepalese food and fantastic location.",
     },
   ];
 
@@ -40,23 +56,37 @@
   }
 
   function renderNote(nextIndex, animate) {
-    index = (nextIndex + featuredNotes.length) % featuredNotes.length;
-    const note = featuredNotes[index];
+    index = (nextIndex + featuredReviews.length) % featuredReviews.length;
+    const review = featuredReviews[index];
 
     const applyContent = () => {
       stage.innerHTML = `
-        <blockquote class="quote-text">${note.content}</blockquote>
-        <div class="quote-meta">
-          <div>
-            <p class="review-author">${note.author}</p>
-            <p class="caption">${note.origin}</p>
+        <a
+          href="${review.url}"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="quote-link"
+          aria-label="Read ${review.author}'s review on Google"
+        >
+          <blockquote class="quote-text">${review.content}</blockquote>
+          <div class="quote-meta">
+            <div>
+              <p class="review-author">${review.author}</p>
+              <p class="caption">${review.date} · Google review</p>
+            </div>
+            <span class="quote-external">
+              <span>${review.rating} / 5.0 · View on Google</span>
+              <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7" />
+                <polyline points="7 7 17 7 17 17" />
+              </svg>
+            </span>
           </div>
-          <span class="mono" style="color: var(--ink-muted)">5.0 / 5.0</span>
-        </div>
+        </a>
       `;
       if (counter) {
         counter.textContent = `${formatIndex(index)} / ${String(
-          featuredNotes.length
+          featuredReviews.length
         ).padStart(2, "0")}`;
       }
       stage.style.opacity = "1";
