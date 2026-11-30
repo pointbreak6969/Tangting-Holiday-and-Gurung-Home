@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /accommotation-list.html
+Disallow: /assets/pdfs/
+
+Sitemap: https://tangtingholidayandgurunghome.com/sitemap.xml
